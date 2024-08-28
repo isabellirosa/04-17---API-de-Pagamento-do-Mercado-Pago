@@ -15,7 +15,7 @@ def gerar_link_pagamento():
             }
         ],
         "back_urls": {
-            "success": "http://127.0.0.1:5000/compracerta",
+            "success": "http://localhost:5175/home",
             "failure": "http://127.0.0.1:5000/compraerrada",
             "pending": "http://127.0.0.1:5000/compraerrada",
         },
